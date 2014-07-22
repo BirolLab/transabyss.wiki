@@ -5,8 +5,8 @@ The Trans-ABySS package has 3 main applications:
 
 ### Content:  
 **PART 1. Assembly with `transabyss`**  
-+ [1.1] Usage  
-+ [1.2] Running transabyss  
++ [1.1] [Usage](#11-usage)  
++ [1.2] [Running transabyss](#12-running-transabyss)  
 + [1.3] Input reads  
 + [1.4] Output assembly path  
 + [1.5] k-mer size  
@@ -97,7 +97,7 @@ Strand-specific reads are expected to have `/1` reads in _reverse_ direction and
     =================== transcript
     F/2 -->
 
-
+----
   
 ### PART 2. Merging assemblies with `transabyss-merge`
   
@@ -142,6 +142,8 @@ b.fa | k48.
 c.fa | k64.  
   
 One prefix for sequences from each input assembly FASTA file. This feature helps you keep track of the origin of each seqeunce in the merged assembly.
+
+----
 
 ### PART 3. Analyzing an assembly with `transabyss-analyze`
 
