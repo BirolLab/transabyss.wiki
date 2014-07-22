@@ -7,11 +7,11 @@ The Trans-ABySS package has 3 main applications:
 **PART 1. Assembly with `transabyss`**  
 + [1.1] [Usage](#11-usage)  
 + [1.2] [Running transabyss](#12-running-transabyss)  
-+ [1.3] Input reads  
-+ [1.4] Output assembly path  
-+ [1.5] k-mer size  
-+ [1.6] MPI and multi-threading  
-+ [1.7] Strand-specific assembly  
++ [1.3] [Input reads](#13-input-reads)  
++ [1.4] [Output assembly path](#14-output-assembly-path)  
++ [1.5] [k-mer size](#15-k-mer-size)  
++ [1.6] [MPI and multi-threading](#16-mpi-and-multi-threading)  
++ [1.7] [Strand-specific assembly](#17-strand-specific-assembly)  
 
 **PART 2. Merging assemblies with `transabyss-merge`**  
 + [2.1] Usage   
