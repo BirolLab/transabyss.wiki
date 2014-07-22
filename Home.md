@@ -93,8 +93,8 @@ Only the first stage of assembly (de Bruijn graph) could benefit from MPI; all r
 Use option `--SS` to indicate that input reads are strand-specific.
 Strand-specific reads are expected to have `/1` reads in _reverse_ direction and `/2` reads in _forward_ direction, ie.
     
-                <-- R/1
-    =================== transcript
+                      <-- R/1
+    ======================= transcript
     F/2 -->
 
 ----
@@ -269,3 +269,5 @@ The following options are intended for cluster jobs only.
                           job (force '--submit')
     --no-tmpdir           do not use the default temp directory $TMPDIR for
                           cluster jobs
+
+----
