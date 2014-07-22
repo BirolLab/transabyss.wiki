@@ -4,7 +4,7 @@ The Trans-ABySS package has 3 main applications:
 3. **transabyss-analyze**  - analyze an assembly, either from (1) or (2), for structural variants and splice variants  
 
 ### Content:  
-**PART 1. Assembly with transabyss**  
+**PART 1. Assembly with `transabyss`**  
 + [1.1] Usage  
 + [1.2] Running transabyss  
 + [1.3] Input reads  
@@ -13,14 +13,14 @@ The Trans-ABySS package has 3 main applications:
 + [1.6] MPI and multi-threading  
 + [1.7] Strand-specific assembly  
 
-**PART 2. Merging assemblies with transabyss-merge**  
+**PART 2. Merging assemblies with `transabyss-merge`**  
 + [2.1] Usage   
 + [2.2] Running transabyss-merge  
 + [2.3] Minimum and maximum k-mer sizes  
 + [2.4] Output merged assembly path  
 + [2.5] Output sequence prefixes  
 
-**PART 3. Analyzing an assembly with transabyss-analyze**  
+**PART 3. Analyzing an assembly with `transabyss-analyze`**  
 + [3.1] Usage  
 + [3.2] Running transabyss-analyze  
 + [3.3] PYTHONPATH  
@@ -32,7 +32,7 @@ The Trans-ABySS package has 3 main applications:
 
 ----
 
-### PART 1. Assembly with transabyss.
+### PART 1. Assembly with `transabyss`
 
 #### [1.1] Usage  
 
@@ -99,7 +99,7 @@ Strand-specific reads are expected to have `/1` reads in _reverse_ direction and
 
 
   
-### PART 2. Merging assemblies with transabyss-merge
+### PART 2. Merging assemblies with `transabyss-merge`
   
 Should you choose to assemble the same dataset with different settings (different k-mer sizes), you can merge the assemblies together into one FASTA file for downstream analyses (with `transsabyss-analyze`). When a sequence is contained in a longer sequence, the longer sequence is kept.
 
@@ -143,7 +143,7 @@ c.fa | k64.
   
 One prefix for sequences from each input assembly FASTA file. This feature helps you keep track of the origin of each seqeunce in the merged assembly.
 
-### PART 3. Analyzing an assembly with transabyss-analyze
+### PART 3. Analyzing an assembly with `transabyss-analyze`
 
 Either a single assembly or a merged assembly can be analyzed against a reference genome and annotations for structural variants and splice variants.
 `transabyss-analyze` ONLY works with paired-end reads!
