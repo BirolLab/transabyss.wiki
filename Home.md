@@ -30,6 +30,10 @@ The Trans-ABySS package has 3 main applications:
 + [Configuration files](#37-configuration-files)  
 + [Running on a HPC cluster](#38-running-on-a-hpc-cluster)  
 
+Please use our Google Group <trans-abyss@googlegroups.com> for discussions and support. Existing topics can be viewed at <https://groups.google.com/d/forum/trans-abyss>.
+  
+You may also create issues on our GitHub repository at <https://github.com/bcgsc/transabyss/issues>.
+
 ----
 
 #### PART 1. Assembly with `transabyss`
