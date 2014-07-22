@@ -30,23 +30,23 @@ The Trans-ABySS package has 3 main applications:
 + [3.7] Configuration files  
 + [3.8] Running on a HPC cluster  
 
-
+----
 
 ### PART 1. Assembly with transabyss.
 
-**[1.1] Usage**  
+#### [1.1] Usage  
 
     transabyss --help    
 
     
-**[1.2] Running transabyss**  
+#### [1.2] Running transabyss  
   
     transabyss --se reads.fq  
 
 See below for assembling single-end reads and/or pair-end reads.
 
 
-**[1.3] Input reads**  
+#### [1.3] Input reads  
 
 Supported formats are compressed (gzip/bzip) FASTQ/FASTA/SAM/QSEQ or BAM files.  
 Paired-end reads in FASTQ/A can be interleaved or in separate files.
@@ -62,14 +62,14 @@ combination | reads for sequence content | reads for paired-end linkage | assemb
 `--se SE.fq PE.fq --pe PE.fq` | SE.fq, PE.fq | PE.fq | paired-end
                 
                                  
-**[1.4] Output assembly path**
+#### [1.4] Output assembly path
   
 default:  `./transabyss_1.5.1_assembly/transabyss-final.fa`
   
 Use options `--name` and `--outdir` to change the output directory and assembly name.
   
   
-**[1.5] k-mer size**
+#### [1.5] k-mer size
 
 default: `32`
   
@@ -78,7 +78,7 @@ k=32 has a good trade-off for assembling both rare and common transcripts.
 Using larger k-mers improve the assembly quality of common transcripts and transcripts with repetitive regions, but the assembly of rare transcripts may suffer.
   
   
-**[1.6] MPI and multi-threading**
+#### [1.6] MPI and multi-threading
 
 default:  no mpi processes; singe-threaded
     
@@ -88,7 +88,7 @@ Use option `--mpi` to specify the number of MPI processes.
 Only the first stage of assembly (de Bruijn graph) could benefit from MPI; all remaining stages may be multi-threaded.
 
 
-**[1.7] Strand-specific assembly**
+#### [1.7] Strand-specific assembly
 
 Use option `--SS` to indicate that input reads are strand-specific.
 Strand-specific reads are expected to have `/1` reads in _reverse_ direction and `/2` reads in _forward_ direction, ie.
@@ -103,31 +103,31 @@ Strand-specific reads are expected to have `/1` reads in _reverse_ direction and
   
 Should you choose to assemble the same dataset with different settings (different k-mer sizes), you can merge the assemblies together into one FASTA file for downstream analyses (with `transsabyss-analyze`). When a sequence is contained in a longer sequence, the longer sequence is kept.
 
-**[2.1] Usage**
+#### [2.1] Usage
 
     transabyss-merge --help
 
 
-**[2.2] Running transabyss-merge**
+#### [2.2] Running transabyss-merge
     
 Example:
   
     transabyss-merge a.fa b.fa --mink 32 --maxk 64
 
 
-**[2.3] Minimum and maximum k-mer sizes**
+#### [2.3] Minimum and maximum k-mer sizes
   
 `--mink` and `--maxk` are used to specific the smallest and largest k-mer sizes in the input assemblies.
   
   
-**[2.4] Output merged assembly path**
+#### [2.4] Output merged assembly path
   
 default:  `./transabyss-merged.fa`
   
 Use option `--out` to specify the output path.
 
 
-**[2.5] Output sequence prefixes**
+#### [2.5] Output sequence prefixes
   
 Use option `--prefixes` to specify the prefixes of output sequences.
   
@@ -148,19 +148,19 @@ One prefix for sequences from each input assembly FASTA file. This feature helps
 Either a single assembly or a merged assembly can be analyzed against a reference genome and annotations for structural variants and splice variants.
 `transabyss-analyze` ONLY works with paired-end reads!
 
-**[3.1] Usage**
+#### [3.1] Usage
 
     transabyss-analyze --help
 
 
-**[3.2] Running transabyss-analyze**
+#### [3.2] Running transabyss-analyze
   
 Example:
     
     transabyss-analyze -a a.fa -1 r1.fq -2 r2.fq --ref hg19
 
 
-**[3.3] PYTHONPATH**
+#### [3.3] PYTHONPATH
     
 The absolute path to the Trans-ABySS directory (where `transabyss-analyze` resides) must be part of your `PYTHONPATH` environment variable whenever `transabyss-analyze` is run, ie.
   
@@ -168,7 +168,7 @@ The absolute path to the Trans-ABySS directory (where `transabyss-analyze` resid
     transabyss-analyze -a a.fa -1 r1.fq -2 r2.fq --ref hg19
       
       
-**[3.4] Reference genome and annotations**
+#### [3.4] Reference genome and annotations
   
 Use option `--ref` to specify the name of reference genome under the `[references]` section in the configuration file at:
   
@@ -187,7 +187,7 @@ The hg19 reference genome, annotations, and index files would be placed under th
 For analyses against other reference genomes, please consult us in the Google Group.
   
   
-**[3.5] Alignments and Analyses**
+#### [3.5] Alignments and Analyses
     
 Use option `--align` to specify the alignment stages to run.
 Use option `--analyze` to specify the analysis stages to run.
@@ -208,7 +208,7 @@ Example:
 This command would run `c2g r2c r2g` alignments prior to `fusion` analysis.
 
 
-**[3.6] Top-level output directory**
+#### [3.6] Top-level output directory
 
 default:  `./transabyss_1.5.1_analysis`
   
@@ -226,7 +226,7 @@ Under this top-level directory, each alignment/analysis stage would create its o
     `-- track
   
   
-**[3.7] Configuration files**
+#### [3.7] Configuration files
   
 3 configuration files for `transabyss-analyze`:
   
@@ -252,7 +252,7 @@ There are several templates for cluster job-script in the directory:
 Use option `--template` to specify an alternate location of this directory.
 
 
-**[3.8] Running on a HPC cluster**
+#### [3.8] Running on a HPC cluster
   
 By default, all alignments and analyses stages would be run on your local machine.
 The following options are intended for cluster jobs only.
