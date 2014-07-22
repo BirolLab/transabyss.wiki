@@ -5,30 +5,30 @@ The Trans-ABySS package has 3 main applications:
 
 ### Content:  
 **PART 1. Assembly with `transabyss`**  
-+ [1.1] [Usage](#11-usage)  
-+ [1.2] [Running transabyss](#12-running-transabyss)  
-+ [1.3] [Input reads](#13-input-reads)  
-+ [1.4] [Output assembly path](#14-output-assembly-path)  
-+ [1.5] [k-mer size](#15-k-mer-size)  
-+ [1.6] [MPI and multi-threading](#16-mpi-and-multi-threading)  
-+ [1.7] [Strand-specific assembly](#17-strand-specific-assembly)  
++ [Usage](#11-usage)  
++ [Running transabyss](#12-running-transabyss)  
++ [Input reads](#13-input-reads)  
++ [Output assembly path](#14-output-assembly-path)  
++ [k-mer size](#15-k-mer-size)  
++ [MPI and multi-threading](#16-mpi-and-multi-threading)  
++ [Strand-specific assembly](#17-strand-specific-assembly)  
 
 **PART 2. Merging assemblies with `transabyss-merge`**  
-+ [2.1] Usage   
-+ [2.2] Running transabyss-merge  
-+ [2.3] Minimum and maximum k-mer sizes  
-+ [2.4] Output merged assembly path  
-+ [2.5] Output sequence prefixes  
++ [Usage](#21-usage)   
++ [Running transabyss-merge](#22-running-transabyss-merge)  
++ [Minimum and maximum k-mer sizes](#23-minimum-and-maximum-k-mer-sizes)  
++ [Output merged assembly path](#24-output-merged-assembly-path)  
++ [Output sequence prefixes](#25-output-sequence-prefixes)  
 
 **PART 3. Analyzing an assembly with `transabyss-analyze`**  
-+ [3.1] Usage  
-+ [3.2] Running transabyss-analyze  
-+ [3.3] PYTHONPATH  
-+ [3.4] Reference genome and annotations  
-+ [3.5] Alignments and Analyses  
-+ [3.6] Top-level output directory  
-+ [3.7] Configuration files  
-+ [3.8] Running on a HPC cluster  
++ [Usage](#31-usage)  
++ [Running transabyss-analyze](#32-running-transabyss-analyze)  
++ [PYTHONPATH](#33-pythonpath)  
++ [Reference genome and annotations](#34-reference-genome-and-annotations)  
++ [Alignments and Analyses](#35-alignments-and-analyses)  
++ [Top-level output directory](#36-top-level-output-directory)  
++ [Configuration files](#37-configuration-files)  
++ [Running on a HPC cluster](#38-running-on-a-hpc-cluster)  
 
 ----
 
