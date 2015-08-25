@@ -68,7 +68,7 @@ combination | reads for sequence content | reads for paired-end linkage | assemb
                                  
 ##### [1.4] Output assembly path
   
-default:  `./transabyss_1.5.1_assembly/transabyss-final.fa`
+default:  `./transabyss_1.5.3_assembly/transabyss-final.fa`
   
 Use options `--name` and `--outdir` to change the output directory and assembly name.
   
@@ -170,7 +170,7 @@ Example:
     
 The absolute path to the Trans-ABySS directory (where `transabyss-analyze` resides) must be part of your `PYTHONPATH` environment variable whenever `transabyss-analyze` is run, ie.
   
-    export PYTHONPATH=/home/username/transabyss1.5.1/:$PYTHONPATH
+    export PYTHONPATH=/home/username/transabyss1.5.3/:$PYTHONPATH
     transabyss-analyze -a a.fa -1 r1.fq -2 r2.fq --ref hg19
       
       
@@ -216,13 +216,13 @@ This command would run `c2g r2c r2g` alignments prior to `fusion` analysis.
 
 ##### [3.6] Top-level output directory
 
-default:  `./transabyss_1.5.1_analysis`
+default:  `./transabyss_1.5.3_analysis`
   
 Use option `--outdir` to specify the top-level output directory.
   
 Under this top-level directory, each alignment/analysis stage would create its own output directory:
   
-    transabyss_1.5.1_analysis/
+    transabyss_1.5.3_analysis/
     |-- contigs_to_genome
     |-- fusions
     |-- indels
