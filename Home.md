@@ -1,7 +1,7 @@
 The Trans-ABySS package has 3 main applications:  
 1. **transabyss** - RNAseq assembler at a single k-mer size  
 2. **transabyss-merge** - merge multiple assemblies from (1)  
-3. **transabyss-analyze**  - analyze an assembly, either from (1) or (2), for structural variants and splice variants  
+
 
 ### Content:  
 **PART 1. Assembly with `transabyss`**  
