@@ -1,4 +1,4 @@
-The Trans-ABySS package has 3 main applications:  
+The Trans-ABySS package has 2 main applications:  
 1. **transabyss** - RNAseq assembler at a single k-mer size  
 2. **transabyss-merge** - merge multiple assemblies from (1)  
 
